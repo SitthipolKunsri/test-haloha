@@ -1,0 +1,8 @@
+
+{
+  "name": "LibraryGo - Mobile Library System",
+  "description": "A comprehensive mobile-first library management system featuring book borrowing, returns, history tracking, and an admin dashboard.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

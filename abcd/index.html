@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibraryGo - PHP Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-slate-50 flex items-center justify-center min-h-screen p-6 font-sans">
+    <div class="bg-white max-w-lg w-full rounded-3xl shadow-xl p-8 border border-slate-100">
+        <h1 class="text-3xl font-extrabold text-indigo-600 mb-4">ระบบพร้อมแล้ว!</h1>
+        <p class="text-slate-600 mb-6">ผมได้สร้างระบบ **PHP + MySQL** ให้คุณแล้วตามที่ขอ เพื่อความเสถียรสูงสุดบน XAMPP</p>
+        
+        <div class="space-y-4 text-left bg-slate-50 p-6 rounded-2xl border border-slate-100">
+            <h2 class="font-bold text-slate-800">วิธีติดตั้งใน XAMPP:</h2>
+            <ol class="list-decimal list-inside text-sm text-slate-600 space-y-3">
+                <li>ไปที่ <b>phpMyAdmin</b> (localhost/phpmyadmin)</li>
+                <li>สร้าง Database ชื่อ <code class="bg-indigo-100 px-1 rounded text-indigo-700">library_db</code></li>
+                <li>คลิก Import และเลือกไฟล์ <code class="bg-indigo-100 px-1 rounded text-indigo-700">database.sql</code> ที่ผมสร้างให้</li>
+                <li>คัดลอกไฟล์ PHP ทั้งหมดไปไว้ใน <code class="bg-slate-200 px-1 rounded">htdocs/library</code></li>
+                <li>เปิดเบราว์เซอร์เข้าที่ <code class="bg-indigo-100 px-1 rounded text-indigo-700">localhost/library/index.php</code></li>
+            </ol>
+        </div>
+
+        <div class="mt-8 flex flex-col gap-3">
+            <div class="p-3 bg-emerald-50 rounded-xl border border-emerald-100 text-xs text-emerald-700">
+                <b>Admin Login:</b> username: <b>admin</b> / password: <b>admin</b>
+            </div>
+            <div class="p-3 bg-blue-50 rounded-xl border border-blue-100 text-xs text-blue-700">
+                <b>User Login:</b> username: <b>user1</b> / password: <b>1234</b>
+            </div>
+        </div>
+    </div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
